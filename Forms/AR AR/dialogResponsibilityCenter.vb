@@ -1,0 +1,3 @@
+﻿Public Class dialogResponsibilityCenter
+
+End Class

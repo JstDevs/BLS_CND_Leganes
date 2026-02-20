@@ -1,0 +1,1577 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{0B014188-28D3-47FA-AF69-99706701CD5E}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <StartupObject>BLS_International_Digitization_System.My.MyApplication</StartupObject>
+    <RootNamespace>BLS_International_Digitization_System</RootNamespace>
+    <AssemblyName>Leganes - Collection and Disbursement System</AssemblyName>
+    <FileAlignment>512</FileAlignment>
+    <MyType>WindowsForms</MyType>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+    <IsWebBootstrapper>false</IsWebBootstrapper>
+    <NuGetPackageImportStamp>
+    </NuGetPackageImportStamp>
+    <TargetFrameworkProfile />
+    <PublishUrl>publish\</PublishUrl>
+    <Install>true</Install>
+    <InstallFrom>Disk</InstallFrom>
+    <UpdateEnabled>false</UpdateEnabled>
+    <UpdateMode>Foreground</UpdateMode>
+    <UpdateInterval>7</UpdateInterval>
+    <UpdateIntervalUnits>Days</UpdateIntervalUnits>
+    <UpdatePeriodically>false</UpdatePeriodically>
+    <UpdateRequired>false</UpdateRequired>
+    <MapFileExtensions>true</MapFileExtensions>
+    <ApplicationRevision>0</ApplicationRevision>
+    <ApplicationVersion>1.0.0.%2a</ApplicationVersion>
+    <UseApplicationTrust>false</UseApplicationTrust>
+    <BootstrapperEnabled>true</BootstrapperEnabled>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <DefineDebug>true</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DocumentationFile>Leganes - Collection and Disbursement System.xml</DocumentationFile>
+    <NoWarn>42016,41999,42017,42018,42019,42032,42036,42020,42021,42022</NoWarn>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>x64</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <DefineDebug>false</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DocumentationFile>Leganes - Collection and Disbursement System.xml</DocumentationFile>
+    <NoWarn>42016,41999,42017,42018,42019,42032,42036,42020,42021,42022</NoWarn>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionExplicit>On</OptionExplicit>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionCompare>Binary</OptionCompare>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionStrict>Off</OptionStrict>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionInfer>On</OptionInfer>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationIcon>Leganes_Municipal_Seal.ico</ApplicationIcon>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Debug|x64'">
+    <DebugSymbols>true</DebugSymbols>
+    <DefineDebug>true</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <OutputPath>bin\x64\Debug\</OutputPath>
+    <DocumentationFile>Leganes - Collection and Disbursement System.xml</DocumentationFile>
+    <NoWarn>42016,41999,42017,42018,42019,42032,42036,42020,42021,42022</NoWarn>
+    <DebugType>full</DebugType>
+    <PlatformTarget>x64</PlatformTarget>
+    <Prefer32Bit>true</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Release|x64'">
+    <DefineTrace>true</DefineTrace>
+    <OutputPath>bin\x64\Release\</OutputPath>
+    <DocumentationFile>Leganes - Collection and Disbursement System.xml</DocumentationFile>
+    <Optimize>true</Optimize>
+    <NoWarn>42016,41999,42017,42018,42019,42032,42036,42020,42021,42022</NoWarn>
+    <DebugType>pdbonly</DebugType>
+    <PlatformTarget>x64</PlatformTarget>
+    <Prefer32Bit>true</Prefer32Bit>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="BouncyCastle.Crypto, Version=1.8.9.0, Culture=neutral, PublicKeyToken=0e99375e54769942, processorArchitecture=MSIL">
+      <HintPath>packages\Portable.BouncyCastle.1.8.9\lib\net40\BouncyCastle.Crypto.dll</HintPath>
+    </Reference>
+    <Reference Include="CrystalDecisions.CrystalReports.Engine, Version=13.0.4000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\Downloads\CrystalDecisions.CrystalReports.Engine.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="CrystalDecisions.ReportSource, Version=13.0.4000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\Downloads\CrystalDecisions.ReportSource.dll</HintPath>
+    </Reference>
+    <Reference Include="CrystalDecisions.Shared, Version=13.0.4000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\Downloads\CrystalDecisions.Shared.dll</HintPath>
+    </Reference>
+    <Reference Include="CrystalDecisions.Windows.Forms, Version=13.0.4000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\Downloads\CrystalDecisions.Windows.Forms.dll</HintPath>
+    </Reference>
+    <Reference Include="FontAwesome.Sharp, Version=6.6.0.0, Culture=neutral, PublicKeyToken=d16d1e4e568ec10f, processorArchitecture=MSIL">
+      <HintPath>packages\FontAwesome.Sharp.6.6.0\lib\net48\FontAwesome.Sharp.dll</HintPath>
+    </Reference>
+    <Reference Include="GemBox.Pdf, Version=17.0.0.1438, Culture=neutral, PublicKeyToken=b1b72c69714d4847, processorArchitecture=MSIL">
+      <HintPath>packages\GemBox.Pdf.17.0.1438\lib\net462\GemBox.Pdf.dll</HintPath>
+    </Reference>
+    <Reference Include="GemBox.Pdf.Ocr, Version=17.0.0.1438, Culture=neutral, PublicKeyToken=b1b72c69714d4847, processorArchitecture=MSIL">
+      <HintPath>packages\GemBox.Pdf.Ocr.17.0.1438\lib\net462\GemBox.Pdf.Ocr.dll</HintPath>
+    </Reference>
+    <Reference Include="HarfBuzzSharp, Version=1.0.0.0, Culture=neutral, PublicKeyToken=0738eb9f132ed756, processorArchitecture=MSIL">
+      <HintPath>packages\HarfBuzzSharp.2.8.2\lib\net462\HarfBuzzSharp.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Office.Interop.Excel, Version=15.0.0.0, Culture=neutral, PublicKeyToken=71e9bce111e9429c, processorArchitecture=MSIL">
+      <HintPath>packages\Microsoft.Office.Interop.Excel.15.0.4795.1001\lib\net20\Microsoft.Office.Interop.Excel.dll</HintPath>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </Reference>
+    <Reference Include="Pkcs11Interop, Version=5.1.1.0, Culture=neutral, PublicKeyToken=c10e9c2d8c006d2a, processorArchitecture=MSIL">
+      <HintPath>packages\Pkcs11Interop.5.1.1\lib\net45\Pkcs11Interop.dll</HintPath>
+    </Reference>
+    <Reference Include="PresentationCore" />
+    <Reference Include="PresentationFramework" />
+    <Reference Include="ReachFramework" />
+    <Reference Include="SkiaSharp, Version=2.88.0.0, Culture=neutral, PublicKeyToken=0738eb9f132ed756, processorArchitecture=MSIL">
+      <HintPath>packages\SkiaSharp.2.88.6\lib\net462\SkiaSharp.dll</HintPath>
+    </Reference>
+    <Reference Include="System">
+      <HintPath>..\..\..\..\..\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\System.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Buffers, Version=4.0.3.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>packages\System.Buffers.4.5.1\lib\net461\System.Buffers.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Memory, Version=4.0.1.2, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>packages\System.Memory.4.5.5\lib\net461\System.Memory.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Numerics" />
+    <Reference Include="System.Numerics.Vectors, Version=4.1.4.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>packages\System.Numerics.Vectors.4.5.0\lib\net46\System.Numerics.Vectors.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Printing" />
+    <Reference Include="System.Runtime.CompilerServices.Unsafe, Version=4.0.4.1, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>packages\System.Runtime.CompilerServices.Unsafe.4.5.3\lib\net461\System.Runtime.CompilerServices.Unsafe.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Runtime.Serialization" />
+    <Reference Include="System.Security" />
+    <Reference Include="System.ValueTuple, Version=4.0.3.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>packages\System.ValueTuple.4.5.0\lib\net47\System.ValueTuple.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Web.Extensions" />
+    <Reference Include="System.Web.Services" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Windows.Forms.DataVisualization" />
+    <Reference Include="System.Xaml" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="WindowsBase" />
+  </ItemGroup>
+  <ItemGroup>
+    <Import Include="Microsoft.VisualBasic" />
+    <Import Include="System" />
+    <Import Include="System.Collections" />
+    <Import Include="System.Collections.Generic" />
+    <Import Include="System.Data" />
+    <Import Include="System.Drawing" />
+    <Import Include="System.Diagnostics" />
+    <Import Include="System.Windows.Forms" />
+    <Import Include="System.Linq" />
+    <Import Include="System.Xml.Linq" />
+    <Import Include="System.Threading.Tasks" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="ApplicationEvents.vb" />
+    <Compile Include="Forms\AR AR\AmountToWords.vb" />
+    <Compile Include="Forms\AR AR\BeginningBalance.vb" />
+    <Compile Include="Forms\AR AR\ComboBoxHelper.vb" />
+    <Compile Include="Forms\AR AR\Dashboard\frmBudgetDashboard.Designer.vb">
+      <DependentUpon>frmBudgetDashboard.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\AR AR\Dashboard\frmBudgetDashboard.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\AR AR\Dashboard\frmCollectionDashboard.Designer.vb">
+      <DependentUpon>frmCollectionDashboard.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\AR AR\Dashboard\frmCollectionDashboard.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\AR AR\Dashboard\frmDisbursementDashboard.Designer.vb">
+      <DependentUpon>frmDisbursementDashboard.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\AR AR\Dashboard\frmDisbursementDashboard.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\AR AR\Dashboard\frmMain.Designer.vb">
+      <DependentUpon>frmMain.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\AR AR\Dashboard\frmMain.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\AR AR\dialogAttachment.Designer.vb">
+      <DependentUpon>dialogAttachment.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\AR AR\dialogAttachment.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\AR AR\dialogBeginningBalance.Designer.vb">
+      <DependentUpon>dialogBeginningBalance.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\AR AR\dialogBeginningBalance.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\AR AR\dialogBeginningBalanceTransfer.Designer.vb">
+      <DependentUpon>dialogBeginningBalanceTransfer.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\AR AR\dialogBeginningBalanceTransfer.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\AR AR\dialogCitizen.Designer.vb">
+      <DependentUpon>dialogCitizen.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\AR AR\dialogCitizen.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\AR AR\dialogExcelTool.Designer.vb">
+      <DependentUpon>dialogExcelTool.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\AR AR\dialogExcelTool.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\AR AR\DialogFiscalYear.Designer.vb">
+      <DependentUpon>DialogFiscalYear.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\AR AR\DialogFiscalYear.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\AR AR\dialogItem.Designer.vb">
+      <DependentUpon>dialogItem.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\AR AR\dialogItem.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\AR AR\dialogItem2.Designer.vb">
+      <DependentUpon>dialogItem2.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\AR AR\dialogItem2.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\AR AR\dialogItemDV.Designer.vb">
+      <DependentUpon>dialogItemDV.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\AR AR\dialogItemDV.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\AR AR\dialogItemStandalone.Designer.vb">
+      <DependentUpon>dialogItemStandalone.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\AR AR\dialogItemStandalone.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\AR AR\dialogList.Designer.vb">
+      <DependentUpon>dialogList.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\AR AR\dialogList.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\AR AR\dialogPayable.Designer.vb">
+      <DependentUpon>dialogPayable.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\AR AR\dialogPayable.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\AR AR\dialogPayees.Designer.vb">
+      <DependentUpon>dialogPayees.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\AR AR\dialogPayees.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\AR AR\dialogResponsibilityCenter.Designer.vb">
+      <DependentUpon>dialogResponsibilityCenter.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\AR AR\dialogResponsibilityCenter.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\AR AR\dialogStandalone.Designer.vb">
+      <DependentUpon>dialogStandalone.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\AR AR\dialogStandalone.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\AR AR\Form1.Designer.vb">
+      <DependentUpon>Form1.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\AR AR\Form1.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmAttachmentViewer.Designer.vb">
+      <DependentUpon>frmAttachmentViewer.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmAttachmentViewer.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmBudgetReport.Designer.vb">
+      <DependentUpon>frmBudgetReport.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmBudgetReport.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\AR AR\frm2307.Designer.vb">
+      <DependentUpon>frm2307.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\AR AR\frm2307.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmAccountCategory.Designer.vb">
+      <DependentUpon>frmAccountCategory.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmAccountCategory.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmAccountsReceivable.Designer.vb">
+      <DependentUpon>frmAccountsReceivable.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmAccountsReceivable.vb" />
+    <Compile Include="Forms\AR AR\frmAccountSubType.Designer.vb">
+      <DependentUpon>frmAccountSubType.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmAccountSubType.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmAccountType.Designer.vb">
+      <DependentUpon>frmAccountType.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmAccountType.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmAPInvoice.Designer.vb">
+      <DependentUpon>frmAPInvoice.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmAPInvoice.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmApprovalMatrix.Designer.vb">
+      <DependentUpon>frmApprovalMatrix.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmApprovalMatrix.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmApproverByEmployee.Designer.vb">
+      <DependentUpon>frmApproverByEmployee.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmApproverByEmployee.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmAR.Designer.vb">
+      <DependentUpon>frmAR.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmAR.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmBank.Designer.vb">
+      <DependentUpon>frmBank.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmBank.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmBankaPermit.Designer.vb">
+      <DependentUpon>frmBankaPermit.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmBankaPermit.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmBarangay.Designer.vb">
+      <DependentUpon>frmBarangay.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmBarangay.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmBeginningBalance.Designer.vb">
+      <DependentUpon>frmBeginningBalance.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmBeginningBalance.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmCollectionReport.Designer.vb">
+      <DependentUpon>frmCollectionReport.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmCollectionReport.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmCommunityTaxCorp.Designer.vb">
+      <DependentUpon>frmCommunityTaxCorp.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmCommunityTaxCorp.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmConsolidatedFSP.Designer.vb">
+      <DependentUpon>frmConsolidatedFSP.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmConsolidatedFSP.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmFinancialPosition.Designer.vb">
+      <DependentUpon>frmFinancialPosition.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmFinancialPosition.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmFURS.Designer.vb">
+      <DependentUpon>frmFURS.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmFURS.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmPostingPeriod.Designer.vb">
+      <DependentUpon>frmPostingPeriod.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmPostingPeriod.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmPPACodeInput.Designer.vb">
+      <DependentUpon>frmPPACodeInput.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmPPACodeInput.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmPPECategory.Designer.vb">
+      <DependentUpon>frmPPECategory.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmPPECategory.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmPPEList.Designer.vb">
+      <DependentUpon>frmPPEList.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmPPEList.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmPPESupplier.Designer.vb">
+      <DependentUpon>frmPPESupplier.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmPPESupplier.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmProjectType.Designer.vb">
+      <DependentUpon>frmProjectType.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmProjectType.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmPublicMarketTicket.Designer.vb">
+      <DependentUpon>frmPublicMarketTicket.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmPublicMarketTicket.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmPurchaseRequest.Designer.vb">
+      <DependentUpon>frmPurchaseRequest.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmPurchaseRequest.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmRCI.Designer.vb">
+      <DependentUpon>frmRCI.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmRCI.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmSAAOB.Designer.vb">
+      <DependentUpon>frmSAAOB.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmSAAOB.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmSubFund.Designer.vb">
+      <DependentUpon>frmSubFund.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmSubFund.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmTravellingOrder.Designer.vb">
+      <DependentUpon>frmTravellingOrder.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmTravellingOrder.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\AR AR\RPT\frmBaseUnitValue.Designer.vb">
+      <DependentUpon>frmBaseUnitValue.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\AR AR\RPT\frmBaseUnitValue.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmBudget.Designer.vb">
+      <DependentUpon>frmBudget.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmBudget.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmBudgetAllotment.Designer.vb">
+      <DependentUpon>frmBudgetAllotment.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmBudgetAllotment.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmBudgetChange.Designer.vb">
+      <DependentUpon>frmBudgetChange.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmBudgetChange.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmBudgetSummary.Designer.vb">
+      <DependentUpon>frmBudgetSummary.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmBudgetSummary.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmBudgetSupplemental.Designer.vb">
+      <DependentUpon>frmBudgetSupplemental.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmBudgetSupplemental.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmBudgetTransfer.Designer.vb">
+      <DependentUpon>frmBudgetTransfer.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmBudgetTransfer.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmBudgetType.Designer.vb">
+      <DependentUpon>frmBudgetType.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmBudgetType.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmBurialOR.Designer.vb">
+      <DependentUpon>frmBurialOR.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmBurialOR.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmBusinessApplication.Designer.vb">
+      <DependentUpon>frmBusinessApplication.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmBusinessApplication.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmCashbook.Designer.vb">
+      <DependentUpon>frmCashbook.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmCashbook.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmChartofAccounts.Designer.vb">
+      <DependentUpon>frmChartofAccounts.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmChartofAccounts.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmChartofAccountsSettings.Designer.vb">
+      <DependentUpon>frmChartofAccountsSettings.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmChartofAccountsSettings.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmCheckCashJournal.Designer.vb">
+      <DependentUpon>frmCheckCashJournal.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmCheckCashJournal.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmCheque.Designer.vb">
+      <DependentUpon>frmCheque.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmCheque.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmChequeVoucher.Designer.vb">
+      <DependentUpon>frmChequeVoucher.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmChequeVoucher.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmChqBLS.Designer.vb">
+      <DependentUpon>frmChqBLS.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmChqBLS.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmCitizen.Designer.vb">
+      <DependentUpon>frmCitizen.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmCitizen.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmCollectionReciept.Designer.vb">
+      <DependentUpon>frmCollectionReciept.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmCollectionReciept.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmCommunityTaxCertificate.Designer.vb">
+      <DependentUpon>frmCommunityTaxCertificate.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmCommunityTaxCertificate.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmConsolidatedStatement.Designer.vb">
+      <DependentUpon>frmConsolidatedStatement.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmConsolidatedStatement.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmCurrency.Designer.vb">
+      <DependentUpon>frmCurrency.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmCurrency.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmCustomer.Designer.vb">
+      <DependentUpon>frmCustomer.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmCustomer.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\AR AR\Dashboard\frmDashboard.Designer.vb">
+      <DependentUpon>frmDashboard.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\AR AR\Dashboard\frmDashboard.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmDialog.Designer.vb">
+      <DependentUpon>frmDialog.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmDialog.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmDisbursementVoucher.Designer.vb">
+      <DependentUpon>frmDisbursementVoucher.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmDisbursementVoucher.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmDocumentType.Designer.vb">
+      <DependentUpon>frmDocumentType.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmDocumentType.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmDocumentTypeCategory.Designer.vb">
+      <DependentUpon>frmDocumentTypeCategory.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmDocumentTypeCategory.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmEmployee.Designer.vb">
+      <DependentUpon>frmEmployee.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmEmployee.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmEmploymentStatus.Designer.vb">
+      <DependentUpon>frmEmploymentStatus.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmEmploymentStatus.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmFinancialStatement.Designer.vb">
+      <DependentUpon>frmFinancialStatement.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmFinancialStatement.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmFiscalYear.Designer.vb">
+      <DependentUpon>frmFiscalYear.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmFiscalYear.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmFunds.Designer.vb">
+      <DependentUpon>frmFunds.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmFunds.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmFundTransfer.Designer.vb">
+      <DependentUpon>frmFundTransfer.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmFundTransfer.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmGeneralJournal1.Designer.vb">
+      <DependentUpon>frmGeneralJournal1.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmGeneralJournal1.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmGeneralLedger.Designer.vb">
+      <DependentUpon>frmGeneralLedger.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmGeneralLedger.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmGeneralOR.Designer.vb">
+      <DependentUpon>frmGeneralOR.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmGeneralOR.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmGeneralRevision.Designer.vb">
+      <DependentUpon>frmGeneralRevision.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmGeneralRevision.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmIndustryType.Designer.vb">
+      <DependentUpon>frmIndustryType.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmIndustryType.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmItem.Designer.vb">
+      <DependentUpon>frmItem.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmItem.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmItemUnit.Designer.vb">
+      <DependentUpon>frmItemUnit.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmItemUnit.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmJournalEntryVouchers.Designer.vb">
+      <DependentUpon>frmJournalEntryVouchers.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmJournalEntryVouchers.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmLGUMaintenance.Designer.vb">
+      <DependentUpon>frmLGUMaintenance.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmLGUMaintenance.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmMarriageOR.Designer.vb">
+      <DependentUpon>frmMarriageOR.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmMarriageOR.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmMunicipality.Designer.vb">
+      <DependentUpon>frmMunicipality.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmMunicipality.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmNationality.Designer.vb">
+      <DependentUpon>frmNationality.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmNationality.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmObligation.Designer.vb">
+      <DependentUpon>frmObligation.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmObligation.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmPaymentMethod.Designer.vb">
+      <DependentUpon>frmPaymentMethod.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmPaymentMethod.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmPaymentTerms.Designer.vb">
+      <DependentUpon>frmPaymentTerms.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmPaymentTerms.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmPosition.Designer.vb">
+      <DependentUpon>frmPosition.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmPosition.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmPositionLevel.Designer.vb">
+      <DependentUpon>frmPositionLevel.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmPositionLevel.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmPrntOR.Designer.vb">
+      <DependentUpon>frmPrntOR.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmPrntOR.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmProject.Designer.vb">
+      <DependentUpon>frmProject.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmProject.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmProperty.Designer.vb">
+      <DependentUpon>frmProperty.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmProperty.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\AR AR\RPT\frmPropertyClassification.Designer.vb">
+      <DependentUpon>frmPropertyClassification.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\AR AR\RPT\frmPropertyClassification.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmProvince.Designer.vb">
+      <DependentUpon>frmProvince.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmProvince.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmPurchaseRequestForPayment.Designer.vb">
+      <DependentUpon>frmPurchaseRequestForPayment.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmPurchaseRequestForPayment.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\AR AR\RPT\frmRealPropertyTaxOR.Designer.vb">
+      <DependentUpon>frmRealPropertyTaxOR.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\AR AR\RPT\frmRealPropertyTaxOR.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmRegion.Designer.vb">
+      <DependentUpon>frmRegion.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmRegion.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmSubsidiaryLedger.Designer.vb">
+      <DependentUpon>frmSubsidiaryLedger.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmSubsidiaryLedger.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmTaxCode.Designer.vb">
+      <DependentUpon>frmTaxCode.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmTaxCode.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\AR AR\RPT\frmTaxDeclaration.Designer.vb">
+      <DependentUpon>frmTaxDeclaration.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\AR AR\RPT\frmTaxDeclaration.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmTravelOrder.Designer.vb">
+      <DependentUpon>frmTravelOrder.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmTravelOrder.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmTrialBalance.Designer.vb">
+      <DependentUpon>frmTrialBalance.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmTrialBalance.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmVendor.Designer.vb">
+      <DependentUpon>frmVendor.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmVendor.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmVendorCustomerType.Designer.vb">
+      <DependentUpon>frmVendorCustomerType.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmVendorCustomerType.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmVendorType.Designer.vb">
+      <DependentUpon>frmVendorType.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmVendorType.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmWarningMessage.Designer.vb">
+      <DependentUpon>frmWarningMessage.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmWarningMessage.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\AR AR\RPT\RPT.vb" />
+    <Compile Include="Forms\AR AR\RPT\RPTOR.Designer.vb">
+      <DependentUpon>RPTOR.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\AR AR\RPT\RPTOR.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Digitization\frmBatchPDFUpload.Designer.vb">
+      <DependentUpon>frmBatchPDFUpload.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Digitization\frmBatchPDFUpload.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Digitization\frmChangePassword.Designer.vb">
+      <DependentUpon>frmChangePassword.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Digitization\frmChangePassword.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\frmDepartment.Designer.vb">
+      <DependentUpon>frmDepartment.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\frmDepartment.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\frmDigitization.Designer.vb">
+      <DependentUpon>frmDigitization.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\frmDigitization.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Digitization\frmDocuments.Designer.vb">
+      <DependentUpon>frmDocuments.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Digitization\frmDocuments.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Digitization\frmAllocation.Designer.vb">
+      <DependentUpon>frmAllocation.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Digitization\frmAllocation.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Digitization\frmLogin.Designer.vb">
+      <DependentUpon>frmLogin.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Digitization\frmLogin.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmInvoiceAccounts.Designer.vb">
+      <DependentUpon>frmInvoiceAccounts.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\AR AR\frmInvoiceAccounts.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\frmReport.Designer.vb">
+      <DependentUpon>frmReport.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\frmReport.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\frmSubdepartment.Designer.vb">
+      <DependentUpon>frmSubdepartment.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\frmSubdepartment.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Digitization\frmBatchExcelUpload.Designer.vb">
+      <DependentUpon>frmBatchExcelUpload.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Digitization\frmBatchExcelUpload.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Digitization\frmUser.Designer.vb">
+      <DependentUpon>frmUser.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Digitization\frmUser.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Digitization\frmUserAccess.Designer.vb">
+      <DependentUpon>frmUserAccess.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Digitization\frmUserAccess.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\ResourceManager.vb" />
+    <Compile Include="Module1.vb" />
+    <Compile Include="My Project\AssemblyInfo.vb" />
+    <Compile Include="My Project\Application.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Application.myapp</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="My Project\Resources.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="My Project\Settings.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Forms\AR AR\Dashboard\frmBudgetDashboard.resx">
+      <DependentUpon>frmBudgetDashboard.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\AR AR\Dashboard\frmCollectionDashboard.resx">
+      <DependentUpon>frmCollectionDashboard.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\AR AR\Dashboard\frmDisbursementDashboard.resx">
+      <DependentUpon>frmDisbursementDashboard.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\AR AR\Dashboard\frmMain.resx">
+      <DependentUpon>frmMain.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\AR AR\dialogAttachment.resx">
+      <DependentUpon>dialogAttachment.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\AR AR\dialogBeginningBalance.resx">
+      <DependentUpon>dialogBeginningBalance.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\AR AR\dialogBeginningBalanceTransfer.resx">
+      <DependentUpon>dialogBeginningBalanceTransfer.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\AR AR\dialogCitizen.resx">
+      <DependentUpon>dialogCitizen.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\AR AR\dialogExcelTool.resx">
+      <DependentUpon>dialogExcelTool.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\AR AR\DialogFiscalYear.resx">
+      <DependentUpon>DialogFiscalYear.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\AR AR\dialogItem.resx">
+      <DependentUpon>dialogItem.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\AR AR\dialogItem2.resx">
+      <DependentUpon>dialogItem2.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\AR AR\dialogItemDV.resx">
+      <DependentUpon>dialogItemDV.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\AR AR\dialogList.resx">
+      <DependentUpon>dialogList.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\AR AR\dialogPayable.resx">
+      <DependentUpon>dialogPayable.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\AR AR\dialogResponsibilityCenter.resx">
+      <DependentUpon>dialogResponsibilityCenter.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\AR AR\dialogStandalone.resx">
+      <DependentUpon>dialogStandalone.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\AR AR\Form1.resx">
+      <DependentUpon>Form1.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\AR AR\frm2307.resx">
+      <DependentUpon>frm2307.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\AR AR\frmAccountCategory.resx">
+      <DependentUpon>frmAccountCategory.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\AR AR\frmAccountsReceivable.resx">
+      <DependentUpon>frmAccountsReceivable.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\AR AR\frmAccountSubType.resx">
+      <DependentUpon>frmAccountSubType.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\AR AR\frmAccountType.resx">
+      <DependentUpon>frmAccountType.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\AR AR\frmAPInvoice.resx">
+      <DependentUpon>frmAPInvoice.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\AR AR\frmApprovalMatrix.resx">
+      <DependentUpon>frmApprovalMatrix.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\AR AR\frmApproverByEmployee.resx">
+      <DependentUpon>frmApproverByEmployee.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\AR AR\frmAR.resx">
+      <DependentUpon>frmAR.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\AR AR\frmAttachmentViewer.resx">
+      <DependentUpon>frmAttachmentViewer.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\AR AR\frmBank.resx">
+      <DependentUpon>frmBank.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\AR AR\frmBankaPermit.resx">
+      <DependentUpon>frmBankaPermit.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\AR AR\frmBarangay.resx">
+      <DependentUpon>frmBarangay.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\AR AR\frmBeginningBalance.resx">
+      <DependentUpon>frmBeginningBalance.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\AR AR\frmBudgetReport.resx">
+      <DependentUpon>frmBudgetReport.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\AR AR\frmCollectionReport.resx">
+      <DependentUpon>frmCollectionReport.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\AR AR\frmCommunityTaxCorp.resx">
+      <DependentUpon>frmCommunityTaxCorp.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\AR AR\frmConsolidatedFSP.resx">
+      <DependentUpon>frmConsolidatedFSP.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\AR AR\frmFinancialPosition.resx">
+      <DependentUpon>frmFinancialPosition.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\AR AR\frmFURS.resx">
+      <DependentUpon>frmFURS.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\AR AR\frmPostingPeriod.resx">
+      <DependentUpon>frmPostingPeriod.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\AR AR\frmPPACodeInput.resx">
+      <DependentUpon>frmPPACodeInput.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\AR AR\frmPPECategory.resx">
+      <DependentUpon>frmPPECategory.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\AR AR\frmPPEList.resx">
+      <DependentUpon>frmPPEList.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\AR AR\frmPPESupplier.resx">
+      <DependentUpon>frmPPESupplier.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\AR AR\frmProjectType.resx">
+      <DependentUpon>frmProjectType.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\AR AR\frmPublicMarketTicket.resx">
+      <DependentUpon>frmPublicMarketTicket.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\AR AR\frmPurchaseRequest.resx">
+      <DependentUpon>frmPurchaseRequest.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\AR AR\frmRCI.resx">
+      <DependentUpon>frmRCI.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\AR AR\frmSAAOB.resx">
+      <DependentUpon>frmSAAOB.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\AR AR\frmSubFund.resx">
+      <DependentUpon>frmSubFund.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\AR AR\frmTravellingOrder.resx">
+      <DependentUpon>frmTravellingOrder.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\AR AR\RPT\frmBaseUnitValue.resx">
+      <DependentUpon>frmBaseUnitValue.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\AR AR\frmBudget.resx">
+      <DependentUpon>frmBudget.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\AR AR\frmBudgetAllotment.resx">
+      <DependentUpon>frmBudgetAllotment.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\AR AR\frmBudgetChange.resx">
+      <DependentUpon>frmBudgetChange.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\AR AR\frmBudgetSummary.resx">
+      <DependentUpon>frmBudgetSummary.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\AR AR\frmBudgetSupplemental.resx">
+      <DependentUpon>frmBudgetSupplemental.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\AR AR\frmBudgetTransfer.resx">
+      <DependentUpon>frmBudgetTransfer.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\AR AR\frmBudgetType.resx">
+      <DependentUpon>frmBudgetType.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\AR AR\frmBurialOR.resx">
+      <DependentUpon>frmBurialOR.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\AR AR\frmBusinessApplication.resx">
+      <DependentUpon>frmBusinessApplication.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\AR AR\frmCashbook.resx">
+      <DependentUpon>frmCashbook.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\AR AR\frmChartofAccounts.resx">
+      <DependentUpon>frmChartofAccounts.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\AR AR\frmChartofAccountsSettings.resx">
+      <DependentUpon>frmChartofAccountsSettings.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\AR AR\frmCheckCashJournal.resx">
+      <DependentUpon>frmCheckCashJournal.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\AR AR\frmCheque.resx">
+      <DependentUpon>frmCheque.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\AR AR\frmChequeVoucher.resx">
+      <DependentUpon>frmChequeVoucher.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\AR AR\frmChqBLS.resx">
+      <DependentUpon>frmChqBLS.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\AR AR\frmCitizen.resx">
+      <DependentUpon>frmCitizen.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\AR AR\frmCollectionReciept.resx">
+      <DependentUpon>frmCollectionReciept.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\AR AR\frmCommunityTaxCertificate.resx">
+      <DependentUpon>frmCommunityTaxCertificate.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\AR AR\frmConsolidatedStatement.resx">
+      <DependentUpon>frmConsolidatedStatement.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\AR AR\frmCurrency.resx">
+      <DependentUpon>frmCurrency.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\AR AR\frmCustomer.resx">
+      <DependentUpon>frmCustomer.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\AR AR\Dashboard\frmDashboard.resx">
+      <DependentUpon>frmDashboard.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\AR AR\frmDialog.resx">
+      <DependentUpon>frmDialog.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\AR AR\frmDisbursementVoucher.resx">
+      <DependentUpon>frmDisbursementVoucher.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\AR AR\frmDocumentType.resx">
+      <DependentUpon>frmDocumentType.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\AR AR\frmDocumentTypeCategory.resx">
+      <DependentUpon>frmDocumentTypeCategory.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\AR AR\frmEmployee.resx">
+      <DependentUpon>frmEmployee.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\AR AR\frmEmploymentStatus.resx">
+      <DependentUpon>frmEmploymentStatus.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\AR AR\frmFinancialStatement.resx">
+      <DependentUpon>frmFinancialStatement.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\AR AR\frmFiscalYear.resx">
+      <DependentUpon>frmFiscalYear.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\AR AR\frmFunds.resx">
+      <DependentUpon>frmFunds.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\AR AR\frmFundTransfer.resx">
+      <DependentUpon>frmFundTransfer.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\AR AR\frmGeneralJournal1.resx">
+      <DependentUpon>frmGeneralJournal1.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\AR AR\frmGeneralLedger.resx">
+      <DependentUpon>frmGeneralLedger.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\AR AR\frmGeneralOR.resx">
+      <DependentUpon>frmGeneralOR.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\AR AR\frmGeneralRevision.resx">
+      <DependentUpon>frmGeneralRevision.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\AR AR\frmIndustryType.resx">
+      <DependentUpon>frmIndustryType.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\AR AR\frmItem.resx">
+      <DependentUpon>frmItem.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\AR AR\frmItemUnit.resx">
+      <DependentUpon>frmItemUnit.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\AR AR\frmJournalEntryVouchers.resx">
+      <DependentUpon>frmJournalEntryVouchers.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\AR AR\frmLGUMaintenance.resx">
+      <DependentUpon>frmLGUMaintenance.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\AR AR\frmMarriageOR.resx">
+      <DependentUpon>frmMarriageOR.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\AR AR\frmMunicipality.resx">
+      <DependentUpon>frmMunicipality.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\AR AR\frmNationality.resx">
+      <DependentUpon>frmNationality.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\AR AR\frmObligation.resx">
+      <DependentUpon>frmObligation.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\AR AR\frmPaymentMethod.resx">
+      <DependentUpon>frmPaymentMethod.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\AR AR\frmPaymentTerms.resx">
+      <DependentUpon>frmPaymentTerms.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\AR AR\frmPosition.resx">
+      <DependentUpon>frmPosition.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\AR AR\frmPositionLevel.resx">
+      <DependentUpon>frmPositionLevel.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\AR AR\frmPrntOR.resx">
+      <DependentUpon>frmPrntOR.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\AR AR\frmProject.resx">
+      <DependentUpon>frmProject.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\AR AR\frmProperty.resx">
+      <DependentUpon>frmProperty.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\AR AR\RPT\frmPropertyClassification.resx">
+      <DependentUpon>frmPropertyClassification.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\AR AR\frmProvince.resx">
+      <DependentUpon>frmProvince.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\AR AR\frmPurchaseRequestForPayment.resx">
+      <DependentUpon>frmPurchaseRequestForPayment.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\AR AR\RPT\frmRealPropertyTaxOR.resx">
+      <DependentUpon>frmRealPropertyTaxOR.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\AR AR\frmRegion.resx">
+      <DependentUpon>frmRegion.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\AR AR\frmSubsidiaryLedger.resx">
+      <DependentUpon>frmSubsidiaryLedger.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\AR AR\frmTaxCode.resx">
+      <DependentUpon>frmTaxCode.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\AR AR\RPT\frmTaxDeclaration.resx">
+      <DependentUpon>frmTaxDeclaration.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\AR AR\frmTravelOrder.resx">
+      <DependentUpon>frmTravelOrder.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\AR AR\frmTrialBalance.resx">
+      <DependentUpon>frmTrialBalance.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\AR AR\frmVendor.resx">
+      <DependentUpon>frmVendor.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\AR AR\frmVendorCustomerType.resx">
+      <DependentUpon>frmVendorCustomerType.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\AR AR\frmVendorType.resx">
+      <DependentUpon>frmVendorType.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\AR AR\frmWarningMessage.resx">
+      <DependentUpon>frmWarningMessage.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\AR AR\RPT\RPTOR.resx">
+      <DependentUpon>RPTOR.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Digitization\frmBatchPDFUpload.resx">
+      <DependentUpon>frmBatchPDFUpload.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Digitization\frmChangePassword.resx">
+      <DependentUpon>frmChangePassword.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\frmDepartment.resx">
+      <DependentUpon>frmDepartment.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\frmDigitization.resx">
+      <DependentUpon>frmDigitization.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Digitization\frmDocuments.resx">
+      <DependentUpon>frmDocuments.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Digitization\frmAllocation.resx">
+      <DependentUpon>frmAllocation.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Digitization\frmLogin.resx">
+      <DependentUpon>frmLogin.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\AR AR\frmInvoiceAccounts.resx">
+      <DependentUpon>frmInvoiceAccounts.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\frmReport.resx">
+      <DependentUpon>frmReport.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\frmSubdepartment.resx">
+      <DependentUpon>frmSubdepartment.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Digitization\frmBatchExcelUpload.resx">
+      <DependentUpon>frmBatchExcelUpload.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Digitization\frmUser.resx">
+      <DependentUpon>frmUser.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Digitization\frmUserAccess.resx">
+      <DependentUpon>frmUserAccess.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="My Project\Resources.resx">
+      <Generator>VbMyResourcesResXFileCodeGenerator</Generator>
+      <CustomToolNamespace>My.Resources</CustomToolNamespace>
+      <SubType>Designer</SubType>
+      <LastGenOutput>Resources.Designer.vb</LastGenOutput>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="Duenas Logo.ico" />
+    <Content Include="fonts\fontawesome-webfont.eot" />
+    <Content Include="fonts\fontawesome-webfont.ttf" />
+    <Content Include="fonts\fontawesome-webfont.woff" />
+    <Content Include="fonts\fontawesome-webfont.woff2" />
+    <Content Include="fonts\FontAwesome.otf" />
+    <None Include="gembox_tesseract_data\eng.traineddata" />
+    <None Include="My Project\Application.myapp">
+      <Generator>MyApplicationCodeGenerator</Generator>
+      <LastGenOutput>Application.Designer.vb</LastGenOutput>
+    </None>
+    <None Include="My Project\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <CustomToolNamespace>My</CustomToolNamespace>
+      <LastGenOutput>Settings.Designer.vb</LastGenOutput>
+    </None>
+    <None Include="App.config" />
+    <None Include="packages.config" />
+    <None Include="Resources\blankpdf.pdf" />
+    <None Include="x64\libleptonica-1.82.0.so" />
+    <None Include="x64\libtesseract50.so" />
+  </ItemGroup>
+  <ItemGroup>
+    <COMReference Include="AcroPDFLib">
+      <Guid>{05BFD3F1-6319-4F30-B752-C7A22889BCC4}</Guid>
+      <VersionMajor>1</VersionMajor>
+      <VersionMinor>0</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>tlbimp</WrapperTool>
+      <Isolated>False</Isolated>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </COMReference>
+    <COMReference Include="AxAcroPDFLib">
+      <Guid>{05BFD3F1-6319-4F30-B752-C7A22889BCC4}</Guid>
+      <VersionMajor>1</VersionMajor>
+      <VersionMinor>0</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>aximp</WrapperTool>
+      <Isolated>False</Isolated>
+    </COMReference>
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="Angadanan_Logo-removebg-preview.ico" />
+    <Content Include="Angadanan_Logo-removebg.ico" />
+    <Content Include="BLS Logo 4.ico" />
+    <Content Include="BLS-LOGO.ico" />
+    <Content Include="Content\font-awesome.css" />
+    <Content Include="Content\font-awesome.min.css" />
+    <Content Include="fonts\fontawesome-webfont.svg" />
+    <Content Include="Generic Logo.ico" />
+    <Content Include="generic-lgu-logo.ico" />
+    <Content Include="Guimba Icon.ico" />
+    <None Include="Images\Generic Logo.png" />
+    <None Include="Images\Angadanan_Logo-removebg.png" />
+    <Content Include="Leganes_Municipal_Seal.ico" />
+    <Content Include="Logo.ico" />
+    <None Include="Resources\San_Mateo_Logo-removebg-preview.png" />
+    <None Include="Resources\27002.jpg" />
+    <None Include="Resources\vecteezy_edit-concept-line-icon-simple-element-illustration-edit_36155302.jpg" />
+    <None Include="Resources\vecteezy_neumorphic-settings-icon-neumorphism-ui-button_11888147.png" />
+    <None Include="Resources\vecteezy_people-3d-icon_24677997.png" />
+    <None Include="Resources\vecteezy_chain-flat-color-outline-icon_19858434 %281%29.png" />
+    <None Include="Resources\vecteezy_print-line-icon_12909519.png" />
+    <None Include="Resources\vecteezy_philippine-peso-icon-money-outline-vector-illustration_5720183.jpg" />
+    <None Include="Resources\3096_R1NUIExBUiAzODktMTY.jpg" />
+    <None Include="Resources\vecteezy_tick-icon-accept-approve-sign-design_10157299.png" />
+    <None Include="Resources\vecteezy_3d-illustration-like-or-correct-symbol-confirmed-or-approved_22377710.png" />
+    <None Include="Resources\vecteezy_cross-check-mark-icon-button-and-no-or-wrong-symbol-on_22377715.png" />
+    <None Include="Resources\vecteezy_3d-bank-icon-illustration-on-transparent-background_16774595.png" />
+    <None Include="Resources\WhatsApp Image 2024-09-11 at 1.47.40 AM.jpeg" />
+    <None Include="Resources\Untitled design %281%29.png" />
+    <None Include="Resources\Untitled design %284%29.png" />
+    <None Include="Resources\Untitled design %285%29.png" />
+    <None Include="Resources\Scandi Desk Name Strip.png" />
+    <None Include="Resources\background.png" />
+    <None Include="Resources\controlBackground.png" />
+    <None Include="Resources\controlBackground2.png" />
+    <None Include="Resources\Untitled design %282%291.png" />
+    <None Include="Resources\Scandi Desk Name Strip %281%29.png" />
+    <None Include="Resources\Scandi Desk Name Strip %285%29.png" />
+    <None Include="Resources\testBackGround.png" />
+    <None Include="Resources\BlankBackground.png" />
+    <None Include="Resources\clipart1523163.png" />
+    <None Include="Resources\yellowBackground.png" />
+    <None Include="Resources\1.png" />
+    <None Include="Resources\testDesign.png" />
+    <None Include="Resources\redesignBusiness.png" />
+    <None Include="Resources\Leganes_Municipal_Seal.png" />
+    <None Include="Resources\BlankBlueBackground.png" />
+    <None Include="Resources\LeganesBack.jpg" />
+    <None Include="Resources\Bagong_Pilipinas_logo.png" />
+    <None Include="Resources\vecteezy_suitcase-lines-vector-icons-on-white-background_6542285.jpg" />
+    <None Include="Resources\user_icon_001.jpg" />
+    <None Include="Resources\11.png" />
+    <None Include="Resources\1 %282%29.png" />
+    <None Include="Resources\San_Dionisio_%28Iloilo%29_Municipal_Seal.png" />
+    <None Include="Resources\2.png" />
+    <None Include="Resources\San Dionisio Back - Copy.JPG" />
+    <None Include="Resources\Angadanan Logo.png" />
+    <None Include="Resources\20210331_134716-1024x576.jpg" />
+    <None Include="Resources\Angadanan_Logo-removebg-preview.png" />
+    <None Include="Resources\Bia8jzMi8.png" />
+    <None Include="Resources\passi.png" />
+    <None Include="Resources\welcome_sign_passi_city_from_duenas.jpg" />
+    <Content Include="passi.ico" />
+    <None Include="Resources\Duenas Logo.png" />
+    <None Include="Resources\Iloilo-Duenas-St-Jerome-Parish-1600-1-1024x769.jpg" />
+    <None Include="Resources\Duenas-Parish.jpg" />
+    <None Include="Resources\Duenas-Parish1.jpg" />
+    <None Include="Resources\leganes background.jpg" />
+    <Content Include="Resources\upload.png" />
+    <None Include="Resources\WhatsApp Image 2025-02-06 at 11.19.41_9a9f0e34.jpg" />
+    <Content Include="San_Dionisio_%28Iloilo%29_Municipal_Seal.ico" />
+    <Content Include="San_Mateo_Logo-removebg-preview.ico" />
+    <Content Include="x64\leptonica-1.82.0.dll" />
+    <Content Include="x64\tesseract50.dll" />
+    <Content Include="x86\leptonica-1.82.0.dll" />
+    <Content Include="x86\tesseract50.dll" />
+  </ItemGroup>
+  <ItemGroup>
+    <BootstrapperPackage Include=".NETFramework,Version=v4.8.1">
+      <Visible>False</Visible>
+      <ProductName>Microsoft .NET Framework 4.8.1 %28x86 and x64%29</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.3.5.SP1">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+  </ItemGroup>
+  <ItemGroup>
+    <WCFMetadata Include="Connected Services\" />
+  </ItemGroup>
+  <ItemGroup />
+  <Import Project="$(MSBuildToolsPath)\Microsoft.VisualBasic.targets" />
+  <Import Project="packages\Syncfusion.Pdf.OCR.WinForms.23.1.41\build\net46\Syncfusion.Pdf.OCR.WinForms.targets" Condition="Exists('packages\Syncfusion.Pdf.OCR.WinForms.23.1.41\build\net46\Syncfusion.Pdf.OCR.WinForms.targets')" />
+  <Target Name="EnsureNuGetPackageBuildImports" BeforeTargets="PrepareForBuild">
+    <PropertyGroup>
+      <ErrorText>This project references NuGet package(s) that are missing on this computer. Use NuGet Package Restore to download them.  For more information, see http://go.microsoft.com/fwlink/?LinkID=322105. The missing file is {0}.</ErrorText>
+    </PropertyGroup>
+    <Error Condition="!Exists('packages\Syncfusion.Pdf.OCR.WinForms.23.1.41\build\net46\Syncfusion.Pdf.OCR.WinForms.targets')" Text="$([System.String]::Format('$(ErrorText)', 'packages\Syncfusion.Pdf.OCR.WinForms.23.1.41\build\net46\Syncfusion.Pdf.OCR.WinForms.targets'))" />
+    <Error Condition="!Exists('packages\HarfBuzzSharp.NativeAssets.macOS.2.8.2\build\net462\HarfBuzzSharp.NativeAssets.macOS.targets')" Text="$([System.String]::Format('$(ErrorText)', 'packages\HarfBuzzSharp.NativeAssets.macOS.2.8.2\build\net462\HarfBuzzSharp.NativeAssets.macOS.targets'))" />
+    <Error Condition="!Exists('packages\HarfBuzzSharp.NativeAssets.Win32.2.8.2\build\net462\HarfBuzzSharp.NativeAssets.Win32.targets')" Text="$([System.String]::Format('$(ErrorText)', 'packages\HarfBuzzSharp.NativeAssets.Win32.2.8.2\build\net462\HarfBuzzSharp.NativeAssets.Win32.targets'))" />
+    <Error Condition="!Exists('packages\SkiaSharp.NativeAssets.macOS.2.88.6\build\net462\SkiaSharp.NativeAssets.macOS.targets')" Text="$([System.String]::Format('$(ErrorText)', 'packages\SkiaSharp.NativeAssets.macOS.2.88.6\build\net462\SkiaSharp.NativeAssets.macOS.targets'))" />
+    <Error Condition="!Exists('packages\SkiaSharp.NativeAssets.Win32.2.88.6\build\net462\SkiaSharp.NativeAssets.Win32.targets')" Text="$([System.String]::Format('$(ErrorText)', 'packages\SkiaSharp.NativeAssets.Win32.2.88.6\build\net462\SkiaSharp.NativeAssets.Win32.targets'))" />
+    <Error Condition="!Exists('packages\GemBox.Pdf.17.0.1438\build\netstandard2.0\GemBox.Pdf.targets')" Text="$([System.String]::Format('$(ErrorText)', 'packages\GemBox.Pdf.17.0.1438\build\netstandard2.0\GemBox.Pdf.targets'))" />
+  </Target>
+  <Import Project="packages\HarfBuzzSharp.NativeAssets.macOS.2.8.2\build\net462\HarfBuzzSharp.NativeAssets.macOS.targets" Condition="Exists('packages\HarfBuzzSharp.NativeAssets.macOS.2.8.2\build\net462\HarfBuzzSharp.NativeAssets.macOS.targets')" />
+  <Import Project="packages\HarfBuzzSharp.NativeAssets.Win32.2.8.2\build\net462\HarfBuzzSharp.NativeAssets.Win32.targets" Condition="Exists('packages\HarfBuzzSharp.NativeAssets.Win32.2.8.2\build\net462\HarfBuzzSharp.NativeAssets.Win32.targets')" />
+  <Import Project="packages\SkiaSharp.NativeAssets.macOS.2.88.6\build\net462\SkiaSharp.NativeAssets.macOS.targets" Condition="Exists('packages\SkiaSharp.NativeAssets.macOS.2.88.6\build\net462\SkiaSharp.NativeAssets.macOS.targets')" />
+  <Import Project="packages\SkiaSharp.NativeAssets.Win32.2.88.6\build\net462\SkiaSharp.NativeAssets.Win32.targets" Condition="Exists('packages\SkiaSharp.NativeAssets.Win32.2.88.6\build\net462\SkiaSharp.NativeAssets.Win32.targets')" />
+  <Import Project="packages\GemBox.Pdf.17.0.1438\build\netstandard2.0\GemBox.Pdf.targets" Condition="Exists('packages\GemBox.Pdf.17.0.1438\build\netstandard2.0\GemBox.Pdf.targets')" />
+</Project>
